@@ -7,7 +7,7 @@ _Anyway, as far as there is no public databases with correct pehash hashes, it i
 1. From author info here it is not clear about sections part - even if bits range looks like 3 bytes for SizeOfRawData and VirtualAddress  index of bytes for hash parts in pseudo-code looks like for 2 bytes.   
 `shash[0]:=virtaddress[9..31]`  
 `shash[2]:=rawsize[8..31]`   
-Skip high order byte? 
+Skip high order byte? Now all 3 bytes are stored in hash.
 
 2. SizeOfHeapCommit and SizeOfStackCommit are expanded to 8 bytes (really to 7 as far as we skip low order byte) for handling PE32+. This does not affect hash for PE32.
 
