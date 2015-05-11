@@ -9,7 +9,7 @@ _Anyway, as far as there is no public databases with correct pehash hashes, it i
 `shash[2]:=rawsize[8..31]`   
 Skip high order byte? Now all 3 bytes are stored in hash.
 
-2. SizeOfHeapCommit and SizeOfStackCommit are expanded to 8 bytes (really to 7 as far as we skip low order byte) for handling PE32+. This does not affect hash for PE32.
+2. XORing of SizeOfHeapCommit and SizeOfStackCommit are expanded to 8 bytes (really XORed 7, as far as we skip low order byte) for handling PE32+. This does not affect hash for PE32.
 
 3. Big or Little Endian byte order to use for storing binary data into hash parts before SHA1? Now it is Big Endian. 
 
